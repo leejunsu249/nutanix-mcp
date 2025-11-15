@@ -96,6 +96,7 @@ spec:
                   name: nutanix-credentials
                   key: template-uuid
                   optional: true
+```
 
 **3. 서버 접근:**
 
